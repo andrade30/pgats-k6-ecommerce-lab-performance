@@ -99,7 +99,7 @@ export function setup() {
 
   const resCategorias = listarCategorias();
   check(resCategorias, {
-    "/get categories (setup) - O status deve ser 200": (r) => r.status === 200,
+    "/get categories - O status deve ser 200": (r) => r.status === 200,
   });
   if (resCategorias.status !== 200) {
     throw new Error("Setup: falha ao listar categorias");
@@ -128,7 +128,7 @@ export function setup() {
     token,
   )
   check(resProduto, {
-    '/post products (setup) - O status deve ser 200 ou 201': (r) => r.status === 200 || r.status === 201,
+    '/post products - O status deve ser 200 ou 201': (r) => r.status === 200 || r.status === 201,
   })
   if (resProduto.status !== 200 && resProduto.status !== 201) {
     fail(
